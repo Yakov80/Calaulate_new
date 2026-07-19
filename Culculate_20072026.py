@@ -10,3 +10,6 @@ def raznost(a,b):
 def umnogit(a,b):
     c = a * b
     print(c)
+
+
+sum(5,2)
